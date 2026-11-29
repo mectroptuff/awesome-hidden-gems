@@ -18,8 +18,11 @@ A bot checks [Hacker News Show HN](https://news.ycombinator.com/show) every day,
 _Refreshed automatically every day by [`scripts/update_feed.py`](scripts/update_feed.py) — see [`.github/workflows/auto-update.yml`](.github/workflows/auto-update.yml). Last run timestamp is inside the block below._
 
 <!-- AUTO-FEED:START -->
-_Last checked: 2026-11-28 15:53 UTC._
+_Last checked: 2026-11-29 15:56 UTC._
 
+- **[Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19](https://github.com/Zabaca/peat)** — 85 points, 14 comments on [Show HN](https://news.ycombinator.com/item?id=50682897) (2026-11-28)
+- **[Show HN: RK3588 QEMU emulator running unmodified Armbian images](https://github.com/petabyt/clanker-rkqemu)** — 51 points, 18 comments on [Show HN](https://news.ycombinator.com/item?id=50685105) (2026-11-29)
+- **[Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)](https://github.com/webbrain-one/webbrain)** — 28 points, 13 comments on [Show HN](https://news.ycombinator.com/item?id=50684551) (2026-11-29)
 - **[Show HN: Fuck_data_brokers.py](https://github.com/gary23w/f-ck_data_brokers)** — 242 points, 53 comments on [Show HN](https://news.ycombinator.com/item?id=50658191) (2026-11-26)
 - **[Show HN: SimDrop – Running iOS simulators in the macOS Finder sidebar](https://github.com/rxliuli/sim-drop)** — 54 points, 10 comments on [Show HN](https://news.ycombinator.com/item?id=50657070) (2026-11-26)
 - **[Show HN: Silent dictation for Claude Code via on-device lip reading](https://github.com/batanus/lip-dictation)** — 17 points, 2 comments on [Show HN](https://news.ycombinator.com/item?id=50655639) (2026-11-26)
@@ -42,9 +45,6 @@ _Last checked: 2026-11-28 15:53 UTC._
 - **[Show HN: VennDB: append-only in-memory Rust DB for rows queried using bit flags](https://github.com/plabayo/venndb)** — 22 points, 1 comments on [Show HN](https://news.ycombinator.com/item?id=50515603) (2026-11-16)
 - **[Show HN: OpenTodo – a self-hosted, local-first task manager in one Go binary](https://github.com/OpenTodoApp/OpenTodo)** — 20 points, 20 comments on [Show HN](https://news.ycombinator.com/item?id=50517352) (2026-11-16)
 - **[Show HN: Pulsar – cross-harness agent to agent communication and messaging](https://github.com/yocontra/pulsar)** — 19 points, 2 comments on [Show HN](https://news.ycombinator.com/item?id=50526967) (2026-11-17)
-- **[Show HN: Agav – an open-source terminal agent designed to waste fewer tokens](https://github.com/prapaa-ai/agav)** — 15 points, 6 comments on [Show HN](https://news.ycombinator.com/item?id=50531644) (2026-11-17)
-- **[Show HN: Coral – Open-source gateway where agents write their own tools](https://github.com/withcoral/coral)** — 46 points, 21 comments on [Show HN](https://news.ycombinator.com/item?id=50517803) (2026-11-16)
-- **[Show HN: db-branch – database branches in seconds for AI agents and CI, via ZFS](https://github.com/db-branch/db-branch)** — 45 points, 16 comments on [Show HN](https://news.ycombinator.com/item?id=50506940) (2026-11-15)
 <!-- AUTO-FEED:END -->
 
 ## CLI & Terminal
