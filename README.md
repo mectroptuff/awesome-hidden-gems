@@ -18,8 +18,10 @@ A bot checks [Hacker News Show HN](https://news.ycombinator.com/show) every day,
 _Refreshed automatically every day by [`scripts/update_feed.py`](scripts/update_feed.py) — see [`.github/workflows/auto-update.yml`](.github/workflows/auto-update.yml). Last run timestamp is inside the block below._
 
 <!-- AUTO-FEED:START -->
-_Last checked: 2026-11-29 15:56 UTC._
+_Last checked: 2026-11-30 19:49 UTC._
 
+- **[Show HN: A 300k-line Zig desktop environment with its own compositor,GUI toolkit](https://github.com/oxydizer/rediwm)** — 65 points, 29 comments on [Show HN](https://news.ycombinator.com/item?id=50693390) (2026-11-29)
+- **[Show HN: Dictate, an iPhone dictation keyboard that cleans up text on-device](https://github.com/satviksinha/dictate)** — 23 points, 3 comments on [Show HN](https://news.ycombinator.com/item?id=50701582) (2026-11-30)
 - **[Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19](https://github.com/Zabaca/peat)** — 85 points, 14 comments on [Show HN](https://news.ycombinator.com/item?id=50682897) (2026-11-28)
 - **[Show HN: RK3588 QEMU emulator running unmodified Armbian images](https://github.com/petabyt/clanker-rkqemu)** — 51 points, 18 comments on [Show HN](https://news.ycombinator.com/item?id=50685105) (2026-11-29)
 - **[Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)](https://github.com/webbrain-one/webbrain)** — 28 points, 13 comments on [Show HN](https://news.ycombinator.com/item?id=50684551) (2026-11-29)
@@ -43,8 +45,6 @@ _Last checked: 2026-11-29 15:56 UTC._
 - **[Show HN: Sutra-OS – A self-hosted ontology platform](https://github.com/0nelight/sutra-os)** — 64 points, 34 comments on [Show HN](https://news.ycombinator.com/item?id=50525052) (2026-11-16)
 - **[Show HN: Open-source, real-time object tracking for live video feeds](https://github.com/aryamandarda/tamserve)** — 34 points, 2 comments on [Show HN](https://news.ycombinator.com/item?id=50523377) (2026-11-16)
 - **[Show HN: VennDB: append-only in-memory Rust DB for rows queried using bit flags](https://github.com/plabayo/venndb)** — 22 points, 1 comments on [Show HN](https://news.ycombinator.com/item?id=50515603) (2026-11-16)
-- **[Show HN: OpenTodo – a self-hosted, local-first task manager in one Go binary](https://github.com/OpenTodoApp/OpenTodo)** — 20 points, 20 comments on [Show HN](https://news.ycombinator.com/item?id=50517352) (2026-11-16)
-- **[Show HN: Pulsar – cross-harness agent to agent communication and messaging](https://github.com/yocontra/pulsar)** — 19 points, 2 comments on [Show HN](https://news.ycombinator.com/item?id=50526967) (2026-11-17)
 <!-- AUTO-FEED:END -->
 
 ## CLI & Terminal
