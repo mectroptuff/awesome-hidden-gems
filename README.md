@@ -18,8 +18,10 @@ A bot checks [Hacker News Show HN](https://news.ycombinator.com/show) every day,
 _Refreshed automatically every day by [`scripts/update_feed.py`](scripts/update_feed.py) — see [`.github/workflows/auto-update.yml`](.github/workflows/auto-update.yml). Last run timestamp is inside the block below._
 
 <!-- AUTO-FEED:START -->
-_Last checked: 2026-12-02 03:47 UTC._
+_Last checked: 2026-12-03 08:29 UTC._
 
+- **[Show HN: Fork-point – Practice a language by rewinding to your first mistake](https://github.com/hiAndrewQuinn/fork-point)** — 22 points, 0 comments on [Show HN](https://news.ycombinator.com/item?id=50704833) (2026-11-30)
+- **[Show HN: Self-hosted Docker image registry. One container, two simple accounts](https://github.com/dellarb/registreasy)** — 21 points, 8 comments on [Show HN](https://news.ycombinator.com/item?id=50740889) (2026-12-03)
 - **[Show HN: ZAR – A new archive format with history, deduplication, encryption](https://github.com/brmmm3/zar-rs)** — 44 points, 28 comments on [Show HN](https://news.ycombinator.com/item?id=50701857) (2026-11-30)
 - **[Show HN: A 300k-line Zig desktop environment with its own compositor,GUI toolkit](https://github.com/oxydizer/rediwm)** — 65 points, 29 comments on [Show HN](https://news.ycombinator.com/item?id=50693390) (2026-11-29)
 - **[Show HN: Dictate, an iPhone dictation keyboard that cleans up text on-device](https://github.com/satviksinha/dictate)** — 23 points, 3 comments on [Show HN](https://news.ycombinator.com/item?id=50701582) (2026-11-30)
@@ -43,8 +45,6 @@ _Last checked: 2026-12-02 03:47 UTC._
 - **[Show HN: Unref – A Python dead code finder built on Ruff's parser](https://github.com/Apakottur/unref)** — 53 points, 13 comments on [Show HN](https://news.ycombinator.com/item?id=50517410) (2026-11-16)
 - **[Show HN: TrnRT – An open-source LLM inference engine for AWS Trainium](https://github.com/RunanywhereAI/trnrt)** — 52 points, 7 comments on [Show HN](https://news.ycombinator.com/item?id=50533270) (2026-11-17)
 - **[Show HN: Deslop skill based on corpus-linguistics and psycholinguistics research](https://github.com/etodanik/deslop)** — 17 points, 5 comments on [Show HN](https://news.ycombinator.com/item?id=50516995) (2026-11-16)
-- **[Show HN: Sutra-OS – A self-hosted ontology platform](https://github.com/0nelight/sutra-os)** — 64 points, 34 comments on [Show HN](https://news.ycombinator.com/item?id=50525052) (2026-11-16)
-- **[Show HN: Open-source, real-time object tracking for live video feeds](https://github.com/aryamandarda/tamserve)** — 34 points, 2 comments on [Show HN](https://news.ycombinator.com/item?id=50523377) (2026-11-16)
 <!-- AUTO-FEED:END -->
 
 ## CLI & Terminal
