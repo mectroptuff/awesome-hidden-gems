@@ -18,8 +18,12 @@ A bot checks [Hacker News Show HN](https://news.ycombinator.com/show) every day,
 _Refreshed automatically every day by [`scripts/update_feed.py`](scripts/update_feed.py) — see [`.github/workflows/auto-update.yml`](.github/workflows/auto-update.yml). Last run timestamp is inside the block below._
 
 <!-- AUTO-FEED:START -->
-_Last checked: 2026-12-03 08:29 UTC._
+_Last checked: 2026-12-04 15:31 UTC._
 
+- **[Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs](https://github.com/giovantenne/nixorium)** — 145 points, 52 comments on [Show HN](https://news.ycombinator.com/item?id=50746009) (2026-12-03)
+- **[Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust](https://github.com/hyscaler/HyScribe)** — 92 points, 77 comments on [Show HN](https://news.ycombinator.com/item?id=50744619) (2026-12-03)
+- **[Show HN: Custom X64-86 Operating System Written from Scratch](https://github.com/adriantips/boltossource)** — 52 points, 31 comments on [Show HN](https://news.ycombinator.com/item?id=50741720) (2026-12-03)
+- **[Show HN: Even More Gestures – Mac trackpad gestures with presets for 60 apps](https://github.com/parterburn/even-more-gestures)** — 24 points, 6 comments on [Show HN](https://news.ycombinator.com/item?id=50747906) (2026-12-03)
 - **[Show HN: Fork-point – Practice a language by rewinding to your first mistake](https://github.com/hiAndrewQuinn/fork-point)** — 22 points, 0 comments on [Show HN](https://news.ycombinator.com/item?id=50704833) (2026-11-30)
 - **[Show HN: Self-hosted Docker image registry. One container, two simple accounts](https://github.com/dellarb/registreasy)** — 21 points, 8 comments on [Show HN](https://news.ycombinator.com/item?id=50740889) (2026-12-03)
 - **[Show HN: ZAR – A new archive format with history, deduplication, encryption](https://github.com/brmmm3/zar-rs)** — 44 points, 28 comments on [Show HN](https://news.ycombinator.com/item?id=50701857) (2026-11-30)
@@ -41,10 +45,6 @@ _Last checked: 2026-12-03 08:29 UTC._
 - **[Show HN: agent-mcts – Monte Carlo tree search on top of Claude Code](https://github.com/natsu0529/agent-mcts)** — 15 points, 2 comments on [Show HN](https://news.ycombinator.com/item?id=50589235) (2026-11-21)
 - **[Show HN: OpenComputer – an open source alternative to Devin](https://github.com/diggerhq/opencomputer)** — 109 points, 36 comments on [Show HN](https://news.ycombinator.com/item?id=50581403) (2026-11-20)
 - **[Show HN: LZ0 -An asymmetric LZ compressor with ultra minimal, 0-alloc decoder](https://github.com/seb3773/lz0)** — 18 points, 5 comments on [Show HN](https://news.ycombinator.com/item?id=50564684) (2026-11-19)
-- **[Show HN: Zpup – Zdog style 3D scenes in JSON, SVG from any angle](https://github.com/rxolve/zpup)** — 15 points, 0 comments on [Show HN](https://news.ycombinator.com/item?id=50556534) (2026-11-19)
-- **[Show HN: Unref – A Python dead code finder built on Ruff's parser](https://github.com/Apakottur/unref)** — 53 points, 13 comments on [Show HN](https://news.ycombinator.com/item?id=50517410) (2026-11-16)
-- **[Show HN: TrnRT – An open-source LLM inference engine for AWS Trainium](https://github.com/RunanywhereAI/trnrt)** — 52 points, 7 comments on [Show HN](https://news.ycombinator.com/item?id=50533270) (2026-11-17)
-- **[Show HN: Deslop skill based on corpus-linguistics and psycholinguistics research](https://github.com/etodanik/deslop)** — 17 points, 5 comments on [Show HN](https://news.ycombinator.com/item?id=50516995) (2026-11-16)
 <!-- AUTO-FEED:END -->
 
 ## CLI & Terminal
