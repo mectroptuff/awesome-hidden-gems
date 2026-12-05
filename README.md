@@ -18,8 +18,10 @@ A bot checks [Hacker News Show HN](https://news.ycombinator.com/show) every day,
 _Refreshed automatically every day by [`scripts/update_feed.py`](scripts/update_feed.py) — see [`.github/workflows/auto-update.yml`](.github/workflows/auto-update.yml). Last run timestamp is inside the block below._
 
 <!-- AUTO-FEED:START -->
-_Last checked: 2026-12-04 15:31 UTC._
+_Last checked: 2026-12-05 15:59 UTC._
 
+- **[Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX](https://github.com/weavon/weavon)** — 332 points, 147 comments on [Show HN](https://news.ycombinator.com/item?id=50762625) (2026-12-04)
+- **[Show HN: Post-quantum secure boot for the ESP32 and Pico 2](https://github.com/microtun/microtun-boot)** — 27 points, 8 comments on [Show HN](https://news.ycombinator.com/item?id=50772972) (2026-12-05)
 - **[Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs](https://github.com/giovantenne/nixorium)** — 145 points, 52 comments on [Show HN](https://news.ycombinator.com/item?id=50746009) (2026-12-03)
 - **[Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust](https://github.com/hyscaler/HyScribe)** — 92 points, 77 comments on [Show HN](https://news.ycombinator.com/item?id=50744619) (2026-12-03)
 - **[Show HN: Custom X64-86 Operating System Written from Scratch](https://github.com/adriantips/boltossource)** — 52 points, 31 comments on [Show HN](https://news.ycombinator.com/item?id=50741720) (2026-12-03)
@@ -43,8 +45,6 @@ _Last checked: 2026-12-04 15:31 UTC._
 - **[Show HN: News Blocklist – a DNS blocklist of 14k news and current-affairs sites](https://github.com/ruairidhflint/news-blocklist)** — 20 points, 10 comments on [Show HN](https://news.ycombinator.com/item?id=50611026) (2026-11-23)
 - **[Show HN: The Riemann Proof Handbook](https://github.com/tamnd/riemann-handbook)** — 77 points, 48 comments on [Show HN](https://news.ycombinator.com/item?id=50596664) (2026-11-22)
 - **[Show HN: agent-mcts – Monte Carlo tree search on top of Claude Code](https://github.com/natsu0529/agent-mcts)** — 15 points, 2 comments on [Show HN](https://news.ycombinator.com/item?id=50589235) (2026-11-21)
-- **[Show HN: OpenComputer – an open source alternative to Devin](https://github.com/diggerhq/opencomputer)** — 109 points, 36 comments on [Show HN](https://news.ycombinator.com/item?id=50581403) (2026-11-20)
-- **[Show HN: LZ0 -An asymmetric LZ compressor with ultra minimal, 0-alloc decoder](https://github.com/seb3773/lz0)** — 18 points, 5 comments on [Show HN](https://news.ycombinator.com/item?id=50564684) (2026-11-19)
 <!-- AUTO-FEED:END -->
 
 ## CLI & Terminal
