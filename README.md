@@ -18,7 +18,7 @@ A bot checks [Hacker News Show HN](https://news.ycombinator.com/show) every day,
 _Refreshed automatically every day by [`scripts/update_feed.py`](scripts/update_feed.py) — see [`.github/workflows/auto-update.yml`](.github/workflows/auto-update.yml). Last run timestamp is inside the block below._
 
 <!-- AUTO-FEED:START -->
-_Last checked: 2026-12-05 15:59 UTC._
+_Last checked: 2026-12-06 16:01 UTC._
 
 - **[Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX](https://github.com/weavon/weavon)** — 332 points, 147 comments on [Show HN](https://news.ycombinator.com/item?id=50762625) (2026-12-04)
 - **[Show HN: Post-quantum secure boot for the ESP32 and Pico 2](https://github.com/microtun/microtun-boot)** — 27 points, 8 comments on [Show HN](https://news.ycombinator.com/item?id=50772972) (2026-12-05)
