@@ -18,8 +18,9 @@ A bot checks [Hacker News Show HN](https://news.ycombinator.com/show) every day,
 _Refreshed automatically every day by [`scripts/update_feed.py`](scripts/update_feed.py) — see [`.github/workflows/auto-update.yml`](.github/workflows/auto-update.yml). Last run timestamp is inside the block below._
 
 <!-- AUTO-FEED:START -->
-_Last checked: 2026-12-07 20:22 UTC._
+_Last checked: 2026-12-08 19:12 UTC._
 
+- **[Show HN: FiiO Snowsky Disc player custom firmware](https://github.com/olegantonyan/discfw)** — 19 points, 2 comments on [Show HN](https://news.ycombinator.com/item?id=50777569) (2026-12-05)
 - **[Show HN: TinyDVD shrinks DVDs by 75% while preserving menus and special features](https://github.com/boutell/tinydvd)** — 29 points, 24 comments on [Show HN](https://news.ycombinator.com/item?id=50783719) (2026-12-06)
 - **[Show HN: Plays – a video player for macOS and Linux that gets HDR right](https://github.com/velocityzen/Plays)** — 16 points, 2 comments on [Show HN](https://news.ycombinator.com/item?id=50788153) (2026-12-06)
 - **[Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX](https://github.com/weavon/weavon)** — 332 points, 147 comments on [Show HN](https://news.ycombinator.com/item?id=50762625) (2026-12-04)
@@ -44,7 +45,6 @@ _Last checked: 2026-12-07 20:22 UTC._
 - **[Show HN: Brickie – Deploy sandboxes in your own AWS account](https://github.com/hatchet-dev/brickie)** — 31 points, 8 comments on [Show HN](https://news.ycombinator.com/item?id=50629936) (2026-11-24)
 - **[Show HN: Type-C – variants, options, generics and pattern matching for C](https://github.com/stass/type-c)** — 48 points, 21 comments on [Show HN](https://news.ycombinator.com/item?id=50602561) (2026-11-22)
 - **[Show HN: I built a game where you are an LLM's subagent](https://github.com/gulivan/worker755)** — 355 points, 86 comments on [Show HN](https://news.ycombinator.com/item?id=50599762) (2026-11-22)
-- **[Show HN: News Blocklist – a DNS blocklist of 14k news and current-affairs sites](https://github.com/ruairidhflint/news-blocklist)** — 20 points, 10 comments on [Show HN](https://news.ycombinator.com/item?id=50611026) (2026-11-23)
 <!-- AUTO-FEED:END -->
 
 ## CLI & Terminal
