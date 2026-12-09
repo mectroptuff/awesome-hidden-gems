@@ -18,8 +18,10 @@ A bot checks [Hacker News Show HN](https://news.ycombinator.com/show) every day,
 _Refreshed automatically every day by [`scripts/update_feed.py`](scripts/update_feed.py) — see [`.github/workflows/auto-update.yml`](.github/workflows/auto-update.yml). Last run timestamp is inside the block below._
 
 <!-- AUTO-FEED:START -->
-_Last checked: 2026-12-08 19:12 UTC._
+_Last checked: 2026-12-09 21:54 UTC._
 
+- **[Show HN: Minimail – A Gmail client for multiple accounts and AI agents](https://github.com/riseandignite/minimail)** — 50 points, 29 comments on [Show HN](https://news.ycombinator.com/item?id=50807502) (2026-12-08)
+- **[Show HN: Entity MCP for AI agents – schema, UI, and RLS/FLS, not raw SQL](https://github.com/yourappspace/yourappspace-mcp)** — 15 points, 1 comments on [Show HN](https://news.ycombinator.com/item?id=50822726) (2026-12-09)
 - **[Show HN: FiiO Snowsky Disc player custom firmware](https://github.com/olegantonyan/discfw)** — 19 points, 2 comments on [Show HN](https://news.ycombinator.com/item?id=50777569) (2026-12-05)
 - **[Show HN: TinyDVD shrinks DVDs by 75% while preserving menus and special features](https://github.com/boutell/tinydvd)** — 29 points, 24 comments on [Show HN](https://news.ycombinator.com/item?id=50783719) (2026-12-06)
 - **[Show HN: Plays – a video player for macOS and Linux that gets HDR right](https://github.com/velocityzen/Plays)** — 16 points, 2 comments on [Show HN](https://news.ycombinator.com/item?id=50788153) (2026-12-06)
@@ -43,8 +45,6 @@ _Last checked: 2026-12-08 19:12 UTC._
 - **[Show HN: Turned a $5 AliExpress clock into a desk Clawd pet(+usage)](https://github.com/click6067-ship-it/token-tv)** — 54 points, 6 comments on [Show HN](https://news.ycombinator.com/item?id=50642300) (2026-11-25)
 - **[Show HN: Mergeon – A native desktop Git client written in Rust with GPUI](https://github.com/Spilveru/mergeon)** — 17 points, 1 comments on [Show HN](https://news.ycombinator.com/item?id=50637887) (2026-11-25)
 - **[Show HN: Brickie – Deploy sandboxes in your own AWS account](https://github.com/hatchet-dev/brickie)** — 31 points, 8 comments on [Show HN](https://news.ycombinator.com/item?id=50629936) (2026-11-24)
-- **[Show HN: Type-C – variants, options, generics and pattern matching for C](https://github.com/stass/type-c)** — 48 points, 21 comments on [Show HN](https://news.ycombinator.com/item?id=50602561) (2026-11-22)
-- **[Show HN: I built a game where you are an LLM's subagent](https://github.com/gulivan/worker755)** — 355 points, 86 comments on [Show HN](https://news.ycombinator.com/item?id=50599762) (2026-11-22)
 <!-- AUTO-FEED:END -->
 
 ## CLI & Terminal
