@@ -18,8 +18,14 @@ A bot checks [Hacker News Show HN](https://news.ycombinator.com/show) every day,
 _Refreshed automatically every day by [`scripts/update_feed.py`](scripts/update_feed.py) — see [`.github/workflows/auto-update.yml`](.github/workflows/auto-update.yml). Last run timestamp is inside the block below._
 
 <!-- AUTO-FEED:START -->
-_Last checked: 2026-12-12 00:00 UTC._
+_Last checked: 2026-12-12 22:50 UTC._
 
+- **[Show HN: Building a peer to peer "internet"](https://github.com/plainprince/pwb)** — 196 points, 117 comments on [Show HN](https://news.ycombinator.com/item?id=50864434) (2026-12-12)
+- **[Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch](https://github.com/Azzurriii/egron)** — 79 points, 27 comments on [Show HN](https://news.ycombinator.com/item?id=50865651) (2026-12-12)
+- **[Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus](https://github.com/tuct/alpstuga-esphome)** — 35 points, 9 comments on [Show HN](https://news.ycombinator.com/item?id=50868134) (2026-12-12)
+- **[Show HN: Lightweight glTF Exports of Microsoft's Rocketbox Avatars for Three.js](https://github.com/ch-bas/rocketbox-threejs)** — 34 points, 5 comments on [Show HN](https://news.ycombinator.com/item?id=50868786) (2026-12-12)
+- **[Show HN: Offidia – Offline Notion alternative in a single HTML file](https://github.com/cr545l/offidia)** — 20 points, 6 comments on [Show HN](https://news.ycombinator.com/item?id=50865776) (2026-12-12)
+- **[Show HN: OiaPeda, a tiny jukebox on your home WiFi](https://github.com/victorcarrico/oiapeda)** — 19 points, 11 comments on [Show HN](https://news.ycombinator.com/item?id=50868442) (2026-12-12)
 - **[Show HN: Minimail – A Gmail client for multiple accounts and AI agents](https://github.com/riseandignite/minimail)** — 50 points, 29 comments on [Show HN](https://news.ycombinator.com/item?id=50807502) (2026-12-08)
 - **[Show HN: Entity MCP for AI agents – schema, UI, and RLS/FLS, not raw SQL](https://github.com/yourappspace/yourappspace-mcp)** — 15 points, 1 comments on [Show HN](https://news.ycombinator.com/item?id=50822726) (2026-12-09)
 - **[Show HN: FiiO Snowsky Disc player custom firmware](https://github.com/olegantonyan/discfw)** — 19 points, 2 comments on [Show HN](https://news.ycombinator.com/item?id=50777569) (2026-12-05)
@@ -39,12 +45,6 @@ _Last checked: 2026-12-12 00:00 UTC._
 - **[Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19](https://github.com/Zabaca/peat)** — 85 points, 14 comments on [Show HN](https://news.ycombinator.com/item?id=50682897) (2026-11-28)
 - **[Show HN: RK3588 QEMU emulator running unmodified Armbian images](https://github.com/petabyt/clanker-rkqemu)** — 51 points, 18 comments on [Show HN](https://news.ycombinator.com/item?id=50685105) (2026-11-29)
 - **[Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)](https://github.com/webbrain-one/webbrain)** — 28 points, 13 comments on [Show HN](https://news.ycombinator.com/item?id=50684551) (2026-11-29)
-- **[Show HN: Fuck_data_brokers.py](https://github.com/gary23w/f-ck_data_brokers)** — 242 points, 53 comments on [Show HN](https://news.ycombinator.com/item?id=50658191) (2026-11-26)
-- **[Show HN: SimDrop – Running iOS simulators in the macOS Finder sidebar](https://github.com/rxliuli/sim-drop)** — 54 points, 10 comments on [Show HN](https://news.ycombinator.com/item?id=50657070) (2026-11-26)
-- **[Show HN: Silent dictation for Claude Code via on-device lip reading](https://github.com/batanus/lip-dictation)** — 17 points, 2 comments on [Show HN](https://news.ycombinator.com/item?id=50655639) (2026-11-26)
-- **[Show HN: Turned a $5 AliExpress clock into a desk Clawd pet(+usage)](https://github.com/click6067-ship-it/token-tv)** — 54 points, 6 comments on [Show HN](https://news.ycombinator.com/item?id=50642300) (2026-11-25)
-- **[Show HN: Mergeon – A native desktop Git client written in Rust with GPUI](https://github.com/Spilveru/mergeon)** — 17 points, 1 comments on [Show HN](https://news.ycombinator.com/item?id=50637887) (2026-11-25)
-- **[Show HN: Brickie – Deploy sandboxes in your own AWS account](https://github.com/hatchet-dev/brickie)** — 31 points, 8 comments on [Show HN](https://news.ycombinator.com/item?id=50629936) (2026-11-24)
 <!-- AUTO-FEED:END -->
 
 ## CLI & Terminal
