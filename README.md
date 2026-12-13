@@ -18,7 +18,7 @@ A bot checks [Hacker News Show HN](https://news.ycombinator.com/show) every day,
 _Refreshed automatically every day by [`scripts/update_feed.py`](scripts/update_feed.py) — see [`.github/workflows/auto-update.yml`](.github/workflows/auto-update.yml). Last run timestamp is inside the block below._
 
 <!-- AUTO-FEED:START -->
-_Last checked: 2026-12-12 22:50 UTC._
+_Last checked: 2026-12-13 22:25 UTC._
 
 - **[Show HN: Building a peer to peer "internet"](https://github.com/plainprince/pwb)** — 196 points, 117 comments on [Show HN](https://news.ycombinator.com/item?id=50864434) (2026-12-12)
 - **[Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch](https://github.com/Azzurriii/egron)** — 79 points, 27 comments on [Show HN](https://news.ycombinator.com/item?id=50865651) (2026-12-12)
