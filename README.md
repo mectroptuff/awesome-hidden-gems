@@ -18,8 +18,13 @@ A bot checks [Hacker News Show HN](https://news.ycombinator.com/show) every day,
 _Refreshed automatically every day by [`scripts/update_feed.py`](scripts/update_feed.py) — see [`.github/workflows/auto-update.yml`](.github/workflows/auto-update.yml). Last run timestamp is inside the block below._
 
 <!-- AUTO-FEED:START -->
-_Last checked: 2026-12-13 22:25 UTC._
+_Last checked: 2026-12-15 02:59 UTC._
 
+- **[Show HN: Grad – open-source post-training stack for developers](https://github.com/gradiated/grad)** — 163 points, 16 comments on [Show HN](https://news.ycombinator.com/item?id=50893397) (2026-12-14)
+- **[Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg](https://github.com/gnawbit/tabretake)** — 42 points, 1 comments on [Show HN](https://news.ycombinator.com/item?id=50890206) (2026-12-14)
+- **[Show HN: Just Dashboard – a self-hosted control panel for a single Linux server](https://github.com/JustDashboard/Just-Dashboard)** — 35 points, 12 comments on [Show HN](https://news.ycombinator.com/item?id=50885345) (2026-12-14)
+- **[Show HN: An open-source linter for SKILL.md where every rule quotes the docs](https://github.com/skillland-io/skill-validator)** — 27 points, 2 comments on [Show HN](https://news.ycombinator.com/item?id=50889337) (2026-12-14)
+- **[Show HN: A robot that physically operate an iPhone](https://github.com/physiclaw/PhysiClaw)** — 19 points, 10 comments on [Show HN](https://news.ycombinator.com/item?id=50884028) (2026-12-14)
 - **[Show HN: Building a peer to peer "internet"](https://github.com/plainprince/pwb)** — 196 points, 117 comments on [Show HN](https://news.ycombinator.com/item?id=50864434) (2026-12-12)
 - **[Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch](https://github.com/Azzurriii/egron)** — 79 points, 27 comments on [Show HN](https://news.ycombinator.com/item?id=50865651) (2026-12-12)
 - **[Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus](https://github.com/tuct/alpstuga-esphome)** — 35 points, 9 comments on [Show HN](https://news.ycombinator.com/item?id=50868134) (2026-12-12)
@@ -40,11 +45,6 @@ _Last checked: 2026-12-13 22:25 UTC._
 - **[Show HN: Fork-point – Practice a language by rewinding to your first mistake](https://github.com/hiAndrewQuinn/fork-point)** — 22 points, 0 comments on [Show HN](https://news.ycombinator.com/item?id=50704833) (2026-11-30)
 - **[Show HN: Self-hosted Docker image registry. One container, two simple accounts](https://github.com/dellarb/registreasy)** — 21 points, 8 comments on [Show HN](https://news.ycombinator.com/item?id=50740889) (2026-12-03)
 - **[Show HN: ZAR – A new archive format with history, deduplication, encryption](https://github.com/brmmm3/zar-rs)** — 44 points, 28 comments on [Show HN](https://news.ycombinator.com/item?id=50701857) (2026-11-30)
-- **[Show HN: A 300k-line Zig desktop environment with its own compositor,GUI toolkit](https://github.com/oxydizer/rediwm)** — 65 points, 29 comments on [Show HN](https://news.ycombinator.com/item?id=50693390) (2026-11-29)
-- **[Show HN: Dictate, an iPhone dictation keyboard that cleans up text on-device](https://github.com/satviksinha/dictate)** — 23 points, 3 comments on [Show HN](https://news.ycombinator.com/item?id=50701582) (2026-11-30)
-- **[Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19](https://github.com/Zabaca/peat)** — 85 points, 14 comments on [Show HN](https://news.ycombinator.com/item?id=50682897) (2026-11-28)
-- **[Show HN: RK3588 QEMU emulator running unmodified Armbian images](https://github.com/petabyt/clanker-rkqemu)** — 51 points, 18 comments on [Show HN](https://news.ycombinator.com/item?id=50685105) (2026-11-29)
-- **[Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)](https://github.com/webbrain-one/webbrain)** — 28 points, 13 comments on [Show HN](https://news.ycombinator.com/item?id=50684551) (2026-11-29)
 <!-- AUTO-FEED:END -->
 
 ## CLI & Terminal
