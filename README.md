@@ -18,8 +18,10 @@ A bot checks [Hacker News Show HN](https://news.ycombinator.com/show) every day,
 _Refreshed automatically every day by [`scripts/update_feed.py`](scripts/update_feed.py) — see [`.github/workflows/auto-update.yml`](.github/workflows/auto-update.yml). Last run timestamp is inside the block below._
 
 <!-- AUTO-FEED:START -->
-_Last checked: 2026-12-15 02:59 UTC._
+_Last checked: 2026-12-16 02:43 UTC._
 
+- **[Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)](https://github.com/cleett/amda)** — 94 points, 21 comments on [Show HN](https://news.ycombinator.com/item?id=50906026) (2026-12-15)
+- **[Show HN: DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive](https://github.com/lymvista/DeskDive)** — 23 points, 5 comments on [Show HN](https://news.ycombinator.com/item?id=50905062) (2026-12-15)
 - **[Show HN: Grad – open-source post-training stack for developers](https://github.com/gradiated/grad)** — 163 points, 16 comments on [Show HN](https://news.ycombinator.com/item?id=50893397) (2026-12-14)
 - **[Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg](https://github.com/gnawbit/tabretake)** — 42 points, 1 comments on [Show HN](https://news.ycombinator.com/item?id=50890206) (2026-12-14)
 - **[Show HN: Just Dashboard – a self-hosted control panel for a single Linux server](https://github.com/JustDashboard/Just-Dashboard)** — 35 points, 12 comments on [Show HN](https://news.ycombinator.com/item?id=50885345) (2026-12-14)
@@ -43,8 +45,6 @@ _Last checked: 2026-12-15 02:59 UTC._
 - **[Show HN: Custom X64-86 Operating System Written from Scratch](https://github.com/adriantips/boltossource)** — 52 points, 31 comments on [Show HN](https://news.ycombinator.com/item?id=50741720) (2026-12-03)
 - **[Show HN: Even More Gestures – Mac trackpad gestures with presets for 60 apps](https://github.com/parterburn/even-more-gestures)** — 24 points, 6 comments on [Show HN](https://news.ycombinator.com/item?id=50747906) (2026-12-03)
 - **[Show HN: Fork-point – Practice a language by rewinding to your first mistake](https://github.com/hiAndrewQuinn/fork-point)** — 22 points, 0 comments on [Show HN](https://news.ycombinator.com/item?id=50704833) (2026-11-30)
-- **[Show HN: Self-hosted Docker image registry. One container, two simple accounts](https://github.com/dellarb/registreasy)** — 21 points, 8 comments on [Show HN](https://news.ycombinator.com/item?id=50740889) (2026-12-03)
-- **[Show HN: ZAR – A new archive format with history, deduplication, encryption](https://github.com/brmmm3/zar-rs)** — 44 points, 28 comments on [Show HN](https://news.ycombinator.com/item?id=50701857) (2026-11-30)
 <!-- AUTO-FEED:END -->
 
 ## CLI & Terminal
