@@ -18,8 +18,9 @@ A bot checks [Hacker News Show HN](https://news.ycombinator.com/show) every day,
 _Refreshed automatically every day by [`scripts/update_feed.py`](scripts/update_feed.py) — see [`.github/workflows/auto-update.yml`](.github/workflows/auto-update.yml). Last run timestamp is inside the block below._
 
 <!-- AUTO-FEED:START -->
-_Last checked: 2026-12-16 17:40 UTC._
+_Last checked: 2026-12-17 13:54 UTC._
 
+- **[Show HN: Ocelot – Compiled programming language for modelling programs with FSP](https://github.com/ocelotlang/ocelot)** — 15 points, 0 comments on [Show HN](https://news.ycombinator.com/item?id=50910147) (2026-12-15)
 - **[Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server](https://github.com/yazinsai/localgpt)** — 34 points, 12 comments on [Show HN](https://news.ycombinator.com/item?id=50914919) (2026-12-16)
 - **[Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)](https://github.com/cleett/amda)** — 94 points, 21 comments on [Show HN](https://news.ycombinator.com/item?id=50906026) (2026-12-15)
 - **[Show HN: DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive](https://github.com/lymvista/DeskDive)** — 23 points, 5 comments on [Show HN](https://news.ycombinator.com/item?id=50905062) (2026-12-15)
@@ -44,7 +45,6 @@ _Last checked: 2026-12-16 17:40 UTC._
 - **[Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs](https://github.com/giovantenne/nixorium)** — 145 points, 52 comments on [Show HN](https://news.ycombinator.com/item?id=50746009) (2026-12-03)
 - **[Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust](https://github.com/hyscaler/HyScribe)** — 92 points, 77 comments on [Show HN](https://news.ycombinator.com/item?id=50744619) (2026-12-03)
 - **[Show HN: Custom X64-86 Operating System Written from Scratch](https://github.com/adriantips/boltossource)** — 52 points, 31 comments on [Show HN](https://news.ycombinator.com/item?id=50741720) (2026-12-03)
-- **[Show HN: Even More Gestures – Mac trackpad gestures with presets for 60 apps](https://github.com/parterburn/even-more-gestures)** — 24 points, 6 comments on [Show HN](https://news.ycombinator.com/item?id=50747906) (2026-12-03)
 <!-- AUTO-FEED:END -->
 
 ## CLI & Terminal
