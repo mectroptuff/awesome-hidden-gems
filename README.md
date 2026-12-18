@@ -18,8 +18,10 @@ A bot checks [Hacker News Show HN](https://news.ycombinator.com/show) every day,
 _Refreshed automatically every day by [`scripts/update_feed.py`](scripts/update_feed.py) — see [`.github/workflows/auto-update.yml`](.github/workflows/auto-update.yml). Last run timestamp is inside the block below._
 
 <!-- AUTO-FEED:START -->
-_Last checked: 2026-12-17 13:54 UTC._
+_Last checked: 2026-12-18 13:30 UTC._
 
+- **[Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed](https://github.com/FedNazar/KittenRed)** — 70 points, 24 comments on [Show HN](https://news.ycombinator.com/item?id=50944081) (2026-12-17)
+- **[Show HN: Gta4-reversed – Clean-room C++20 runtime reimplementation of GTA IV](https://github.com/master4824/gta4-reversed)** — 17 points, 6 comments on [Show HN](https://news.ycombinator.com/item?id=50939675) (2026-12-17)
 - **[Show HN: Ocelot – Compiled programming language for modelling programs with FSP](https://github.com/ocelotlang/ocelot)** — 15 points, 0 comments on [Show HN](https://news.ycombinator.com/item?id=50910147) (2026-12-15)
 - **[Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server](https://github.com/yazinsai/localgpt)** — 34 points, 12 comments on [Show HN](https://news.ycombinator.com/item?id=50914919) (2026-12-16)
 - **[Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)](https://github.com/cleett/amda)** — 94 points, 21 comments on [Show HN](https://news.ycombinator.com/item?id=50906026) (2026-12-15)
@@ -43,8 +45,6 @@ _Last checked: 2026-12-17 13:54 UTC._
 - **[Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX](https://github.com/weavon/weavon)** — 332 points, 147 comments on [Show HN](https://news.ycombinator.com/item?id=50762625) (2026-12-04)
 - **[Show HN: Post-quantum secure boot for the ESP32 and Pico 2](https://github.com/microtun/microtun-boot)** — 27 points, 8 comments on [Show HN](https://news.ycombinator.com/item?id=50772972) (2026-12-05)
 - **[Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs](https://github.com/giovantenne/nixorium)** — 145 points, 52 comments on [Show HN](https://news.ycombinator.com/item?id=50746009) (2026-12-03)
-- **[Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust](https://github.com/hyscaler/HyScribe)** — 92 points, 77 comments on [Show HN](https://news.ycombinator.com/item?id=50744619) (2026-12-03)
-- **[Show HN: Custom X64-86 Operating System Written from Scratch](https://github.com/adriantips/boltossource)** — 52 points, 31 comments on [Show HN](https://news.ycombinator.com/item?id=50741720) (2026-12-03)
 <!-- AUTO-FEED:END -->
 
 ## CLI & Terminal
