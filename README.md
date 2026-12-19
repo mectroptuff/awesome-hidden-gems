@@ -18,8 +18,9 @@ A bot checks [Hacker News Show HN](https://news.ycombinator.com/show) every day,
 _Refreshed automatically every day by [`scripts/update_feed.py`](scripts/update_feed.py) — see [`.github/workflows/auto-update.yml`](.github/workflows/auto-update.yml). Last run timestamp is inside the block below._
 
 <!-- AUTO-FEED:START -->
-_Last checked: 2026-12-18 13:30 UTC._
+_Last checked: 2026-12-19 12:52 UTC._
 
+- **[Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)](https://github.com/V3sr/chonk.cpp)** — 331 points, 100 comments on [Show HN](https://news.ycombinator.com/item?id=50956530) (2026-12-18)
 - **[Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed](https://github.com/FedNazar/KittenRed)** — 70 points, 24 comments on [Show HN](https://news.ycombinator.com/item?id=50944081) (2026-12-17)
 - **[Show HN: Gta4-reversed – Clean-room C++20 runtime reimplementation of GTA IV](https://github.com/master4824/gta4-reversed)** — 17 points, 6 comments on [Show HN](https://news.ycombinator.com/item?id=50939675) (2026-12-17)
 - **[Show HN: Ocelot – Compiled programming language for modelling programs with FSP](https://github.com/ocelotlang/ocelot)** — 15 points, 0 comments on [Show HN](https://news.ycombinator.com/item?id=50910147) (2026-12-15)
@@ -44,7 +45,6 @@ _Last checked: 2026-12-18 13:30 UTC._
 - **[Show HN: Plays – a video player for macOS and Linux that gets HDR right](https://github.com/velocityzen/Plays)** — 16 points, 2 comments on [Show HN](https://news.ycombinator.com/item?id=50788153) (2026-12-06)
 - **[Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX](https://github.com/weavon/weavon)** — 332 points, 147 comments on [Show HN](https://news.ycombinator.com/item?id=50762625) (2026-12-04)
 - **[Show HN: Post-quantum secure boot for the ESP32 and Pico 2](https://github.com/microtun/microtun-boot)** — 27 points, 8 comments on [Show HN](https://news.ycombinator.com/item?id=50772972) (2026-12-05)
-- **[Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs](https://github.com/giovantenne/nixorium)** — 145 points, 52 comments on [Show HN](https://news.ycombinator.com/item?id=50746009) (2026-12-03)
 <!-- AUTO-FEED:END -->
 
 ## CLI & Terminal
