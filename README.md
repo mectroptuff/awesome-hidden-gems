@@ -18,8 +18,9 @@ A bot checks [Hacker News Show HN](https://news.ycombinator.com/show) every day,
 _Refreshed automatically every day by [`scripts/update_feed.py`](scripts/update_feed.py) — see [`.github/workflows/auto-update.yml`](.github/workflows/auto-update.yml). Last run timestamp is inside the block below._
 
 <!-- AUTO-FEED:START -->
-_Last checked: 2026-12-20 12:57 UTC._
+_Last checked: 2026-12-21 16:27 UTC._
 
+- **[Show HN: Open list of 51 direct cancellation links and refund dispute scripts](https://github.com/hitxueliang/cancel-without-pain)** — 153 points, 14 comments on [Show HN](https://news.ycombinator.com/item?id=50977377) (2026-12-20)
 - **[Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip](https://github.com/gianklug/esp-dect)** — 115 points, 34 comments on [Show HN](https://news.ycombinator.com/item?id=50972864) (2026-12-20)
 - **[Show HN: Supergif – Rethinking GIF compression 38 years later](https://github.com/jordanful/supergif)** — 74 points, 19 comments on [Show HN](https://news.ycombinator.com/item?id=50950997) (2026-12-18)
 - **[Show HN: A live map of what your agents are doing](https://github.com/ktataa/patchbay)** — 26 points, 8 comments on [Show HN](https://news.ycombinator.com/item?id=50964416) (2026-12-19)
@@ -44,7 +45,6 @@ _Last checked: 2026-12-20 12:57 UTC._
 - **[Show HN: Minimail – A Gmail client for multiple accounts and AI agents](https://github.com/riseandignite/minimail)** — 50 points, 29 comments on [Show HN](https://news.ycombinator.com/item?id=50807502) (2026-12-08)
 - **[Show HN: Entity MCP for AI agents – schema, UI, and RLS/FLS, not raw SQL](https://github.com/yourappspace/yourappspace-mcp)** — 15 points, 1 comments on [Show HN](https://news.ycombinator.com/item?id=50822726) (2026-12-09)
 - **[Show HN: FiiO Snowsky Disc player custom firmware](https://github.com/olegantonyan/discfw)** — 19 points, 2 comments on [Show HN](https://news.ycombinator.com/item?id=50777569) (2026-12-05)
-- **[Show HN: TinyDVD shrinks DVDs by 75% while preserving menus and special features](https://github.com/boutell/tinydvd)** — 29 points, 24 comments on [Show HN](https://news.ycombinator.com/item?id=50783719) (2026-12-06)
 <!-- AUTO-FEED:END -->
 
 ## CLI & Terminal
