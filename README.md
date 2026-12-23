@@ -18,8 +18,14 @@ A bot checks [Hacker News Show HN](https://news.ycombinator.com/show) every day,
 _Refreshed automatically every day by [`scripts/update_feed.py`](scripts/update_feed.py) — see [`.github/workflows/auto-update.yml`](.github/workflows/auto-update.yml). Last run timestamp is inside the block below._
 
 <!-- AUTO-FEED:START -->
-_Last checked: 2026-12-22 14:42 UTC._
+_Last checked: 2026-12-23 14:30 UTC._
 
+- **[Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown](https://github.com/mr-karan/paraph)** — 64 points, 12 comments on [Show HN](https://news.ycombinator.com/item?id=51010129) (2026-12-22)
+- **[Show HN: Lone Lisp, a Freestanding Lisp for Linux](https://github.com/lone-lang/lone)** — 44 points, 12 comments on [Show HN](https://news.ycombinator.com/item?id=51011417) (2026-12-22)
+- **[Show HN: A benchmark for Libc string/memory functions](https://github.com/ClickHouse/libcBench)** — 37 points, 2 comments on [Show HN](https://news.ycombinator.com/item?id=51007158) (2026-12-22)
+- **[Show HN: Elda – Erlang with a simpler syntax and a live-reloading shell](https://github.com/otthe/elda)** — 35 points, 16 comments on [Show HN](https://news.ycombinator.com/item?id=51019509) (2026-12-23)
+- **[Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex)** — 31 points, 6 comments on [Show HN](https://news.ycombinator.com/item?id=51022963) (2026-12-23)
+- **[Show HN: Kitbash-UI, UI component library for your software dev factories](https://github.com/plattegruber/kitbash-ui)** — 29 points, 4 comments on [Show HN](https://news.ycombinator.com/item?id=51017713) (2026-12-23)
 - **[Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals](https://github.com/day50-dev/unrefuse)** — 116 points, 16 comments on [Show HN](https://news.ycombinator.com/item?id=51001491) (2026-12-22)
 - **[Show HN: Open list of 51 direct cancellation links and refund dispute scripts](https://github.com/hitxueliang/cancel-without-pain)** — 153 points, 14 comments on [Show HN](https://news.ycombinator.com/item?id=50977377) (2026-12-20)
 - **[Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip](https://github.com/gianklug/esp-dect)** — 115 points, 34 comments on [Show HN](https://news.ycombinator.com/item?id=50972864) (2026-12-20)
@@ -39,12 +45,6 @@ _Last checked: 2026-12-22 14:42 UTC._
 - **[Show HN: A robot that physically operate an iPhone](https://github.com/physiclaw/PhysiClaw)** — 19 points, 10 comments on [Show HN](https://news.ycombinator.com/item?id=50884028) (2026-12-14)
 - **[Show HN: Building a peer to peer "internet"](https://github.com/plainprince/pwb)** — 196 points, 117 comments on [Show HN](https://news.ycombinator.com/item?id=50864434) (2026-12-12)
 - **[Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch](https://github.com/Azzurriii/egron)** — 79 points, 27 comments on [Show HN](https://news.ycombinator.com/item?id=50865651) (2026-12-12)
-- **[Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus](https://github.com/tuct/alpstuga-esphome)** — 35 points, 9 comments on [Show HN](https://news.ycombinator.com/item?id=50868134) (2026-12-12)
-- **[Show HN: Lightweight glTF Exports of Microsoft's Rocketbox Avatars for Three.js](https://github.com/ch-bas/rocketbox-threejs)** — 34 points, 5 comments on [Show HN](https://news.ycombinator.com/item?id=50868786) (2026-12-12)
-- **[Show HN: Offidia – Offline Notion alternative in a single HTML file](https://github.com/cr545l/offidia)** — 20 points, 6 comments on [Show HN](https://news.ycombinator.com/item?id=50865776) (2026-12-12)
-- **[Show HN: OiaPeda, a tiny jukebox on your home WiFi](https://github.com/victorcarrico/oiapeda)** — 19 points, 11 comments on [Show HN](https://news.ycombinator.com/item?id=50868442) (2026-12-12)
-- **[Show HN: Minimail – A Gmail client for multiple accounts and AI agents](https://github.com/riseandignite/minimail)** — 50 points, 29 comments on [Show HN](https://news.ycombinator.com/item?id=50807502) (2026-12-08)
-- **[Show HN: Entity MCP for AI agents – schema, UI, and RLS/FLS, not raw SQL](https://github.com/yourappspace/yourappspace-mcp)** — 15 points, 1 comments on [Show HN](https://news.ycombinator.com/item?id=50822726) (2026-12-09)
 <!-- AUTO-FEED:END -->
 
 ## CLI & Terminal
