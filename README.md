@@ -18,8 +18,14 @@ A bot checks [Hacker News Show HN](https://news.ycombinator.com/show) every day,
 _Refreshed automatically every day by [`scripts/update_feed.py`](scripts/update_feed.py) — see [`.github/workflows/auto-update.yml`](.github/workflows/auto-update.yml). Last run timestamp is inside the block below._
 
 <!-- AUTO-FEED:START -->
-_Last checked: 2026-12-23 14:30 UTC._
+_Last checked: 2026-12-24 14:31 UTC._
 
+- **[Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)](https://github.com/thom-heinrich/piratecontextprotocol)** — 197 points, 7 comments on [Show HN](https://news.ycombinator.com/item?id=51012583) (2026-12-22)
+- **[Show HN: Dardo, a super fast open source Rust reimplementation of Skydive](https://github.com/manurueda/dardo)** — 90 points, 41 comments on [Show HN](https://news.ycombinator.com/item?id=51011192) (2026-12-22)
+- **[Show HN: Recovering your data from an undocumented file format using only vizbin](https://github.com/scottvr/vizbin)** — 33 points, 15 comments on [Show HN](https://news.ycombinator.com/item?id=51004233) (2026-12-22)
+- **[Show HN: Self-hosted web scraping engine that bypasses any captcha and challenge](https://github.com/germondai/trawl)** — 27 points, 15 comments on [Show HN](https://news.ycombinator.com/item?id=51013633) (2026-12-22)
+- **[Show HN: DuoInput – share one keyboard and mouse between Mac and Windows](https://github.com/Eginn-33/DuoInput)** — 25 points, 7 comments on [Show HN](https://news.ycombinator.com/item?id=50991571) (2026-12-21)
+- **[Show HN: BreadPilot Update v0.6.1 – 3D electronics lab for Pico and Arduino Uno](https://github.com/Prestical/BreadPilot)** — 20 points, 1 comments on [Show HN](https://news.ycombinator.com/item?id=50995450) (2026-12-21)
 - **[Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown](https://github.com/mr-karan/paraph)** — 64 points, 12 comments on [Show HN](https://news.ycombinator.com/item?id=51010129) (2026-12-22)
 - **[Show HN: Lone Lisp, a Freestanding Lisp for Linux](https://github.com/lone-lang/lone)** — 44 points, 12 comments on [Show HN](https://news.ycombinator.com/item?id=51011417) (2026-12-22)
 - **[Show HN: A benchmark for Libc string/memory functions](https://github.com/ClickHouse/libcBench)** — 37 points, 2 comments on [Show HN](https://news.ycombinator.com/item?id=51007158) (2026-12-22)
@@ -39,12 +45,6 @@ _Last checked: 2026-12-23 14:30 UTC._
 - **[Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)](https://github.com/cleett/amda)** — 94 points, 21 comments on [Show HN](https://news.ycombinator.com/item?id=50906026) (2026-12-15)
 - **[Show HN: DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive](https://github.com/lymvista/DeskDive)** — 23 points, 5 comments on [Show HN](https://news.ycombinator.com/item?id=50905062) (2026-12-15)
 - **[Show HN: Grad – open-source post-training stack for developers](https://github.com/gradiated/grad)** — 163 points, 16 comments on [Show HN](https://news.ycombinator.com/item?id=50893397) (2026-12-14)
-- **[Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg](https://github.com/gnawbit/tabretake)** — 42 points, 1 comments on [Show HN](https://news.ycombinator.com/item?id=50890206) (2026-12-14)
-- **[Show HN: Just Dashboard – a self-hosted control panel for a single Linux server](https://github.com/JustDashboard/Just-Dashboard)** — 35 points, 12 comments on [Show HN](https://news.ycombinator.com/item?id=50885345) (2026-12-14)
-- **[Show HN: An open-source linter for SKILL.md where every rule quotes the docs](https://github.com/skillland-io/skill-validator)** — 27 points, 2 comments on [Show HN](https://news.ycombinator.com/item?id=50889337) (2026-12-14)
-- **[Show HN: A robot that physically operate an iPhone](https://github.com/physiclaw/PhysiClaw)** — 19 points, 10 comments on [Show HN](https://news.ycombinator.com/item?id=50884028) (2026-12-14)
-- **[Show HN: Building a peer to peer "internet"](https://github.com/plainprince/pwb)** — 196 points, 117 comments on [Show HN](https://news.ycombinator.com/item?id=50864434) (2026-12-12)
-- **[Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch](https://github.com/Azzurriii/egron)** — 79 points, 27 comments on [Show HN](https://news.ycombinator.com/item?id=50865651) (2026-12-12)
 <!-- AUTO-FEED:END -->
 
 ## CLI & Terminal
