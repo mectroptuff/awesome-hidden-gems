@@ -18,8 +18,14 @@ A bot checks [Hacker News Show HN](https://news.ycombinator.com/show) every day,
 _Refreshed automatically every day by [`scripts/update_feed.py`](scripts/update_feed.py) — see [`.github/workflows/auto-update.yml`](.github/workflows/auto-update.yml). Last run timestamp is inside the block below._
 
 <!-- AUTO-FEED:START -->
-_Last checked: 2026-12-24 14:31 UTC._
+_Last checked: 2026-12-25 14:25 UTC._
 
+- **[Show HN: BUSE – Block Devices in Userspace](https://github.com/guilt/buse)** — 82 points, 37 comments on [Show HN](https://news.ycombinator.com/item?id=51037202) (2026-12-24)
+- **[Show HN: CeDesk – MIT-licensed, self-hosted alternative to Zendesk and Intercom](https://github.com/Cevanos/CeDesk)** — 19 points, 24 comments on [Show HN](https://news.ycombinator.com/item?id=51019279) (2026-12-23)
+- **[Show HN: Jade – A local-first Markdown workspace for humans and AI agents](https://github.com/ianchitdas/Jade)** — 18 points, 7 comments on [Show HN](https://news.ycombinator.com/item?id=51022099) (2026-12-23)
+- **[Show HN: Dead-simple tech support for your parents](https://github.com/cyranohelp/cyrano)** — 18 points, 3 comments on [Show HN](https://news.ycombinator.com/item?id=51015424) (2026-12-22)
+- **[Show HN: Str – fast, Z3-verified x86-64 string library in a custom SIMD DSL](https://github.com/pg83/str)** — 16 points, 5 comments on [Show HN](https://news.ycombinator.com/item?id=51036624) (2026-12-24)
+- **[Show HN: A 1.15 MB prompt injection model in TypeScript that runs in 0.15ms](https://github.com/anthod0/fast-prompt-guard)** — 15 points, 3 comments on [Show HN](https://news.ycombinator.com/item?id=51039292) (2026-12-24)
 - **[Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)](https://github.com/thom-heinrich/piratecontextprotocol)** — 197 points, 7 comments on [Show HN](https://news.ycombinator.com/item?id=51012583) (2026-12-22)
 - **[Show HN: Dardo, a super fast open source Rust reimplementation of Skydive](https://github.com/manurueda/dardo)** — 90 points, 41 comments on [Show HN](https://news.ycombinator.com/item?id=51011192) (2026-12-22)
 - **[Show HN: Recovering your data from an undocumented file format using only vizbin](https://github.com/scottvr/vizbin)** — 33 points, 15 comments on [Show HN](https://news.ycombinator.com/item?id=51004233) (2026-12-22)
@@ -39,12 +45,6 @@ _Last checked: 2026-12-24 14:31 UTC._
 - **[Show HN: A live map of what your agents are doing](https://github.com/ktataa/patchbay)** — 26 points, 8 comments on [Show HN](https://news.ycombinator.com/item?id=50964416) (2026-12-19)
 - **[Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)](https://github.com/V3sr/chonk.cpp)** — 331 points, 100 comments on [Show HN](https://news.ycombinator.com/item?id=50956530) (2026-12-18)
 - **[Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed](https://github.com/FedNazar/KittenRed)** — 70 points, 24 comments on [Show HN](https://news.ycombinator.com/item?id=50944081) (2026-12-17)
-- **[Show HN: Gta4-reversed – Clean-room C++20 runtime reimplementation of GTA IV](https://github.com/master4824/gta4-reversed)** — 17 points, 6 comments on [Show HN](https://news.ycombinator.com/item?id=50939675) (2026-12-17)
-- **[Show HN: Ocelot – Compiled programming language for modelling programs with FSP](https://github.com/ocelotlang/ocelot)** — 15 points, 0 comments on [Show HN](https://news.ycombinator.com/item?id=50910147) (2026-12-15)
-- **[Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server](https://github.com/yazinsai/localgpt)** — 34 points, 12 comments on [Show HN](https://news.ycombinator.com/item?id=50914919) (2026-12-16)
-- **[Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)](https://github.com/cleett/amda)** — 94 points, 21 comments on [Show HN](https://news.ycombinator.com/item?id=50906026) (2026-12-15)
-- **[Show HN: DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive](https://github.com/lymvista/DeskDive)** — 23 points, 5 comments on [Show HN](https://news.ycombinator.com/item?id=50905062) (2026-12-15)
-- **[Show HN: Grad – open-source post-training stack for developers](https://github.com/gradiated/grad)** — 163 points, 16 comments on [Show HN](https://news.ycombinator.com/item?id=50893397) (2026-12-14)
 <!-- AUTO-FEED:END -->
 
 ## CLI & Terminal
