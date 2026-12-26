@@ -18,8 +18,14 @@ A bot checks [Hacker News Show HN](https://news.ycombinator.com/show) every day,
 _Refreshed automatically every day by [`scripts/update_feed.py`](scripts/update_feed.py) — see [`.github/workflows/auto-update.yml`](.github/workflows/auto-update.yml). Last run timestamp is inside the block below._
 
 <!-- AUTO-FEED:START -->
-_Last checked: 2026-12-25 14:25 UTC._
+_Last checked: 2026-12-26 13:53 UTC._
 
+- **[Show HN: Touch screens for Home Assistant – esphome / lvgl](https://github.com/MaxGramser/homeassistant_espscreen)** — 113 points, 20 comments on [Show HN](https://news.ycombinator.com/item?id=51059526) (2026-12-26)
+- **[Show HN: Rogue – Edit open-weight language models without using a refusal vector](https://github.com/italianconcerto/roguelm)** — 84 points, 13 comments on [Show HN](https://news.ycombinator.com/item?id=51051890) (2026-12-25)
+- **[Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview](https://github.com/ErikHellman/kiri)** — 59 points, 58 comments on [Show HN](https://news.ycombinator.com/item?id=51051509) (2026-12-25)
+- **[Show HN: Swift Native – iOS and Android apps in Swift with hot reload](https://github.com/cl3m/swift-native)** — 42 points, 13 comments on [Show HN](https://news.ycombinator.com/item?id=51049676) (2026-12-25)
+- **[Show HN: "Full Weights" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel](https://github.com/cr0sh/leo-public)** — 40 points, 8 comments on [Show HN](https://news.ycombinator.com/item?id=51050915) (2026-12-25)
+- **[Show HN: Zr – Ruby compiler written in Ruby](https://github.com/ryanseys/zr)** — 20 points, 3 comments on [Show HN](https://news.ycombinator.com/item?id=51054032) (2026-12-25)
 - **[Show HN: BUSE – Block Devices in Userspace](https://github.com/guilt/buse)** — 82 points, 37 comments on [Show HN](https://news.ycombinator.com/item?id=51037202) (2026-12-24)
 - **[Show HN: CeDesk – MIT-licensed, self-hosted alternative to Zendesk and Intercom](https://github.com/Cevanos/CeDesk)** — 19 points, 24 comments on [Show HN](https://news.ycombinator.com/item?id=51019279) (2026-12-23)
 - **[Show HN: Jade – A local-first Markdown workspace for humans and AI agents](https://github.com/ianchitdas/Jade)** — 18 points, 7 comments on [Show HN](https://news.ycombinator.com/item?id=51022099) (2026-12-23)
@@ -39,12 +45,6 @@ _Last checked: 2026-12-25 14:25 UTC._
 - **[Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex)** — 31 points, 6 comments on [Show HN](https://news.ycombinator.com/item?id=51022963) (2026-12-23)
 - **[Show HN: Kitbash-UI, UI component library for your software dev factories](https://github.com/plattegruber/kitbash-ui)** — 29 points, 4 comments on [Show HN](https://news.ycombinator.com/item?id=51017713) (2026-12-23)
 - **[Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals](https://github.com/day50-dev/unrefuse)** — 116 points, 16 comments on [Show HN](https://news.ycombinator.com/item?id=51001491) (2026-12-22)
-- **[Show HN: Open list of 51 direct cancellation links and refund dispute scripts](https://github.com/hitxueliang/cancel-without-pain)** — 153 points, 14 comments on [Show HN](https://news.ycombinator.com/item?id=50977377) (2026-12-20)
-- **[Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip](https://github.com/gianklug/esp-dect)** — 115 points, 34 comments on [Show HN](https://news.ycombinator.com/item?id=50972864) (2026-12-20)
-- **[Show HN: Supergif – Rethinking GIF compression 38 years later](https://github.com/jordanful/supergif)** — 74 points, 19 comments on [Show HN](https://news.ycombinator.com/item?id=50950997) (2026-12-18)
-- **[Show HN: A live map of what your agents are doing](https://github.com/ktataa/patchbay)** — 26 points, 8 comments on [Show HN](https://news.ycombinator.com/item?id=50964416) (2026-12-19)
-- **[Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)](https://github.com/V3sr/chonk.cpp)** — 331 points, 100 comments on [Show HN](https://news.ycombinator.com/item?id=50956530) (2026-12-18)
-- **[Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed](https://github.com/FedNazar/KittenRed)** — 70 points, 24 comments on [Show HN](https://news.ycombinator.com/item?id=50944081) (2026-12-17)
 <!-- AUTO-FEED:END -->
 
 ## CLI & Terminal
