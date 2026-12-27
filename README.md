@@ -18,8 +18,10 @@ A bot checks [Hacker News Show HN](https://news.ycombinator.com/show) every day,
 _Refreshed automatically every day by [`scripts/update_feed.py`](scripts/update_feed.py) — see [`.github/workflows/auto-update.yml`](.github/workflows/auto-update.yml). Last run timestamp is inside the block below._
 
 <!-- AUTO-FEED:START -->
-_Last checked: 2026-12-26 13:53 UTC._
+_Last checked: 2026-12-27 14:06 UTC._
 
+- **[Show HN: An ESP32 Car Gauge](https://github.com/zhengnanli/round-gauge)** — 65 points, 25 comments on [Show HN](https://news.ycombinator.com/item?id=51069573) (2026-12-27)
+- **[Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes](https://github.com/RavenscarAI/WholeChip)** — 21 points, 5 comments on [Show HN](https://news.ycombinator.com/item?id=51066633) (2026-12-26)
 - **[Show HN: Touch screens for Home Assistant – esphome / lvgl](https://github.com/MaxGramser/homeassistant_espscreen)** — 113 points, 20 comments on [Show HN](https://news.ycombinator.com/item?id=51059526) (2026-12-26)
 - **[Show HN: Rogue – Edit open-weight language models without using a refusal vector](https://github.com/italianconcerto/roguelm)** — 84 points, 13 comments on [Show HN](https://news.ycombinator.com/item?id=51051890) (2026-12-25)
 - **[Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview](https://github.com/ErikHellman/kiri)** — 59 points, 58 comments on [Show HN](https://news.ycombinator.com/item?id=51051509) (2026-12-25)
@@ -43,8 +45,6 @@ _Last checked: 2026-12-26 13:53 UTC._
 - **[Show HN: A benchmark for Libc string/memory functions](https://github.com/ClickHouse/libcBench)** — 37 points, 2 comments on [Show HN](https://news.ycombinator.com/item?id=51007158) (2026-12-22)
 - **[Show HN: Elda – Erlang with a simpler syntax and a live-reloading shell](https://github.com/otthe/elda)** — 35 points, 16 comments on [Show HN](https://news.ycombinator.com/item?id=51019509) (2026-12-23)
 - **[Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex)** — 31 points, 6 comments on [Show HN](https://news.ycombinator.com/item?id=51022963) (2026-12-23)
-- **[Show HN: Kitbash-UI, UI component library for your software dev factories](https://github.com/plattegruber/kitbash-ui)** — 29 points, 4 comments on [Show HN](https://news.ycombinator.com/item?id=51017713) (2026-12-23)
-- **[Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals](https://github.com/day50-dev/unrefuse)** — 116 points, 16 comments on [Show HN](https://news.ycombinator.com/item?id=51001491) (2026-12-22)
 <!-- AUTO-FEED:END -->
 
 ## CLI & Terminal
