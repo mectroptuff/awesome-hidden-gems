@@ -18,7 +18,7 @@ A bot checks [Hacker News Show HN](https://news.ycombinator.com/show) every day,
 _Refreshed automatically every day by [`scripts/update_feed.py`](scripts/update_feed.py) — see [`.github/workflows/auto-update.yml`](.github/workflows/auto-update.yml). Last run timestamp is inside the block below._
 
 <!-- AUTO-FEED:START -->
-_Last checked: 2026-12-27 14:06 UTC._
+_Last checked: 2026-12-28 17:23 UTC._
 
 - **[Show HN: An ESP32 Car Gauge](https://github.com/zhengnanli/round-gauge)** — 65 points, 25 comments on [Show HN](https://news.ycombinator.com/item?id=51069573) (2026-12-27)
 - **[Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes](https://github.com/RavenscarAI/WholeChip)** — 21 points, 5 comments on [Show HN](https://news.ycombinator.com/item?id=51066633) (2026-12-26)
