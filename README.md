@@ -18,8 +18,11 @@ A bot checks [Hacker News Show HN](https://news.ycombinator.com/show) every day,
 _Refreshed automatically every day by [`scripts/update_feed.py`](scripts/update_feed.py) — see [`.github/workflows/auto-update.yml`](.github/workflows/auto-update.yml). Last run timestamp is inside the block below._
 
 <!-- AUTO-FEED:START -->
-_Last checked: 2026-12-28 17:23 UTC._
+_Last checked: 2026-12-29 15:31 UTC._
 
+- **[Show HN: Stem Fission, a new music source separation model](https://github.com/facebookresearch/stem-fission)** — 138 points, 36 comments on [Show HN](https://news.ycombinator.com/item?id=51094636) (2026-12-28)
+- **[Show HN: gpucc – An experimental fully GPU-based C compiler](https://github.com/kklemon/gpucc)** — 94 points, 53 comments on [Show HN](https://news.ycombinator.com/item?id=51079151) (2026-12-27)
+- **[Show HN: Kalino – A 10 MB open-source alternative to OpenAI Skydive](https://github.com/anycua/kalino)** — 22 points, 2 comments on [Show HN](https://news.ycombinator.com/item?id=51093831) (2026-12-28)
 - **[Show HN: An ESP32 Car Gauge](https://github.com/zhengnanli/round-gauge)** — 65 points, 25 comments on [Show HN](https://news.ycombinator.com/item?id=51069573) (2026-12-27)
 - **[Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes](https://github.com/RavenscarAI/WholeChip)** — 21 points, 5 comments on [Show HN](https://news.ycombinator.com/item?id=51066633) (2026-12-26)
 - **[Show HN: Touch screens for Home Assistant – esphome / lvgl](https://github.com/MaxGramser/homeassistant_espscreen)** — 113 points, 20 comments on [Show HN](https://news.ycombinator.com/item?id=51059526) (2026-12-26)
@@ -42,9 +45,6 @@ _Last checked: 2026-12-28 17:23 UTC._
 - **[Show HN: BreadPilot Update v0.6.1 – 3D electronics lab for Pico and Arduino Uno](https://github.com/Prestical/BreadPilot)** — 20 points, 1 comments on [Show HN](https://news.ycombinator.com/item?id=50995450) (2026-12-21)
 - **[Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown](https://github.com/mr-karan/paraph)** — 64 points, 12 comments on [Show HN](https://news.ycombinator.com/item?id=51010129) (2026-12-22)
 - **[Show HN: Lone Lisp, a Freestanding Lisp for Linux](https://github.com/lone-lang/lone)** — 44 points, 12 comments on [Show HN](https://news.ycombinator.com/item?id=51011417) (2026-12-22)
-- **[Show HN: A benchmark for Libc string/memory functions](https://github.com/ClickHouse/libcBench)** — 37 points, 2 comments on [Show HN](https://news.ycombinator.com/item?id=51007158) (2026-12-22)
-- **[Show HN: Elda – Erlang with a simpler syntax and a live-reloading shell](https://github.com/otthe/elda)** — 35 points, 16 comments on [Show HN](https://news.ycombinator.com/item?id=51019509) (2026-12-23)
-- **[Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex)** — 31 points, 6 comments on [Show HN](https://news.ycombinator.com/item?id=51022963) (2026-12-23)
 <!-- AUTO-FEED:END -->
 
 ## CLI & Terminal
