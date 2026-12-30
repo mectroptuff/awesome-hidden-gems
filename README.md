@@ -18,8 +18,11 @@ A bot checks [Hacker News Show HN](https://news.ycombinator.com/show) every day,
 _Refreshed automatically every day by [`scripts/update_feed.py`](scripts/update_feed.py) — see [`.github/workflows/auto-update.yml`](.github/workflows/auto-update.yml). Last run timestamp is inside the block below._
 
 <!-- AUTO-FEED:START -->
-_Last checked: 2026-12-29 15:31 UTC._
+_Last checked: 2026-12-30 14:48 UTC._
 
+- **[Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX](https://github.com/colombo-77/trapman)** — 162 points, 44 comments on [Show HN](https://news.ycombinator.com/item?id=51102137) (2026-12-29)
+- **[Show HN: Running Qwen4-35B-A3B without quantization on a 4GB laptop GPU](https://github.com/AmaLS367/AmaFloat)** — 24 points, 11 comments on [Show HN](https://news.ycombinator.com/item?id=51102408) (2026-12-29)
+- **[Show HN: VG – A heterogeneous parallel language for CPUs and GPUs](https://github.com/Kaiyao-Ge/vg-api)** — 15 points, 0 comments on [Show HN](https://news.ycombinator.com/item?id=51113247) (2026-12-30)
 - **[Show HN: Stem Fission, a new music source separation model](https://github.com/facebookresearch/stem-fission)** — 138 points, 36 comments on [Show HN](https://news.ycombinator.com/item?id=51094636) (2026-12-28)
 - **[Show HN: gpucc – An experimental fully GPU-based C compiler](https://github.com/kklemon/gpucc)** — 94 points, 53 comments on [Show HN](https://news.ycombinator.com/item?id=51079151) (2026-12-27)
 - **[Show HN: Kalino – A 10 MB open-source alternative to OpenAI Skydive](https://github.com/anycua/kalino)** — 22 points, 2 comments on [Show HN](https://news.ycombinator.com/item?id=51093831) (2026-12-28)
@@ -42,9 +45,6 @@ _Last checked: 2026-12-29 15:31 UTC._
 - **[Show HN: Recovering your data from an undocumented file format using only vizbin](https://github.com/scottvr/vizbin)** — 33 points, 15 comments on [Show HN](https://news.ycombinator.com/item?id=51004233) (2026-12-22)
 - **[Show HN: Self-hosted web scraping engine that bypasses any captcha and challenge](https://github.com/germondai/trawl)** — 27 points, 15 comments on [Show HN](https://news.ycombinator.com/item?id=51013633) (2026-12-22)
 - **[Show HN: DuoInput – share one keyboard and mouse between Mac and Windows](https://github.com/Eginn-33/DuoInput)** — 25 points, 7 comments on [Show HN](https://news.ycombinator.com/item?id=50991571) (2026-12-21)
-- **[Show HN: BreadPilot Update v0.6.1 – 3D electronics lab for Pico and Arduino Uno](https://github.com/Prestical/BreadPilot)** — 20 points, 1 comments on [Show HN](https://news.ycombinator.com/item?id=50995450) (2026-12-21)
-- **[Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown](https://github.com/mr-karan/paraph)** — 64 points, 12 comments on [Show HN](https://news.ycombinator.com/item?id=51010129) (2026-12-22)
-- **[Show HN: Lone Lisp, a Freestanding Lisp for Linux](https://github.com/lone-lang/lone)** — 44 points, 12 comments on [Show HN](https://news.ycombinator.com/item?id=51011417) (2026-12-22)
 <!-- AUTO-FEED:END -->
 
 ## CLI & Terminal
