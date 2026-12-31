@@ -18,8 +18,12 @@ A bot checks [Hacker News Show HN](https://news.ycombinator.com/show) every day,
 _Refreshed automatically every day by [`scripts/update_feed.py`](scripts/update_feed.py) — see [`.github/workflows/auto-update.yml`](.github/workflows/auto-update.yml). Last run timestamp is inside the block below._
 
 <!-- AUTO-FEED:START -->
-_Last checked: 2026-12-30 14:48 UTC._
+_Last checked: 2026-12-31 14:58 UTC._
 
+- **[Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP](https://github.com/sunmodza/picgrep)** — 114 points, 24 comments on [Show HN](https://news.ycombinator.com/item?id=51129845) (2026-12-31)
+- **[Show HN: Much Faster Rust Compiles](https://github.com/eisbaw/rustc-brr)** — 24 points, 13 comments on [Show HN](https://news.ycombinator.com/item?id=51121230) (2026-12-30)
+- **[Show HN: I indexed 200k UI components so Claude stops building its own](https://github.com/mishafyi/OpenDesign-MCP)** — 21 points, 2 comments on [Show HN](https://news.ycombinator.com/item?id=51123786) (2026-12-30)
+- **[Show HN: A colorful QR-like code w/ 10x text capacity and high distortion resist](https://github.com/minimaxir/qoolr)** — 15 points, 6 comments on [Show HN](https://news.ycombinator.com/item?id=51126393) (2026-12-30)
 - **[Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX](https://github.com/colombo-77/trapman)** — 162 points, 44 comments on [Show HN](https://news.ycombinator.com/item?id=51102137) (2026-12-29)
 - **[Show HN: Running Qwen4-35B-A3B without quantization on a 4GB laptop GPU](https://github.com/AmaLS367/AmaFloat)** — 24 points, 11 comments on [Show HN](https://news.ycombinator.com/item?id=51102408) (2026-12-29)
 - **[Show HN: VG – A heterogeneous parallel language for CPUs and GPUs](https://github.com/Kaiyao-Ge/vg-api)** — 15 points, 0 comments on [Show HN](https://news.ycombinator.com/item?id=51113247) (2026-12-30)
@@ -41,10 +45,6 @@ _Last checked: 2026-12-30 14:48 UTC._
 - **[Show HN: Str – fast, Z3-verified x86-64 string library in a custom SIMD DSL](https://github.com/pg83/str)** — 16 points, 5 comments on [Show HN](https://news.ycombinator.com/item?id=51036624) (2026-12-24)
 - **[Show HN: A 1.15 MB prompt injection model in TypeScript that runs in 0.15ms](https://github.com/anthod0/fast-prompt-guard)** — 15 points, 3 comments on [Show HN](https://news.ycombinator.com/item?id=51039292) (2026-12-24)
 - **[Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)](https://github.com/thom-heinrich/piratecontextprotocol)** — 197 points, 7 comments on [Show HN](https://news.ycombinator.com/item?id=51012583) (2026-12-22)
-- **[Show HN: Dardo, a super fast open source Rust reimplementation of Skydive](https://github.com/manurueda/dardo)** — 90 points, 41 comments on [Show HN](https://news.ycombinator.com/item?id=51011192) (2026-12-22)
-- **[Show HN: Recovering your data from an undocumented file format using only vizbin](https://github.com/scottvr/vizbin)** — 33 points, 15 comments on [Show HN](https://news.ycombinator.com/item?id=51004233) (2026-12-22)
-- **[Show HN: Self-hosted web scraping engine that bypasses any captcha and challenge](https://github.com/germondai/trawl)** — 27 points, 15 comments on [Show HN](https://news.ycombinator.com/item?id=51013633) (2026-12-22)
-- **[Show HN: DuoInput – share one keyboard and mouse between Mac and Windows](https://github.com/Eginn-33/DuoInput)** — 25 points, 7 comments on [Show HN](https://news.ycombinator.com/item?id=50991571) (2026-12-21)
 <!-- AUTO-FEED:END -->
 
 ## CLI & Terminal
