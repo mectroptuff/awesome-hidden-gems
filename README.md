@@ -18,8 +18,10 @@ A bot checks [Hacker News Show HN](https://news.ycombinator.com/show) every day,
 _Refreshed automatically every day by [`scripts/update_feed.py`](scripts/update_feed.py) — see [`.github/workflows/auto-update.yml`](.github/workflows/auto-update.yml). Last run timestamp is inside the block below._
 
 <!-- AUTO-FEED:START -->
-_Last checked: 2026-12-31 14:58 UTC._
+_Last checked: 2027-01-01 15:28 UTC._
 
+- **[Show HN: Raxis – I rebuilt PyTorch's core to understand how it works](https://github.com/pgmesa/raxis)** — 52 points, 2 comments on [Show HN](https://news.ycombinator.com/item?id=51119028) (2026-12-30)
+- **[Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling](https://github.com/ianchitdas/Cadence)** — 48 points, 15 comments on [Show HN](https://news.ycombinator.com/item?id=51145206) (2027-01-01)
 - **[Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP](https://github.com/sunmodza/picgrep)** — 114 points, 24 comments on [Show HN](https://news.ycombinator.com/item?id=51129845) (2026-12-31)
 - **[Show HN: Much Faster Rust Compiles](https://github.com/eisbaw/rustc-brr)** — 24 points, 13 comments on [Show HN](https://news.ycombinator.com/item?id=51121230) (2026-12-30)
 - **[Show HN: I indexed 200k UI components so Claude stops building its own](https://github.com/mishafyi/OpenDesign-MCP)** — 21 points, 2 comments on [Show HN](https://news.ycombinator.com/item?id=51123786) (2026-12-30)
@@ -43,8 +45,6 @@ _Last checked: 2026-12-31 14:58 UTC._
 - **[Show HN: Jade – A local-first Markdown workspace for humans and AI agents](https://github.com/ianchitdas/Jade)** — 18 points, 7 comments on [Show HN](https://news.ycombinator.com/item?id=51022099) (2026-12-23)
 - **[Show HN: Dead-simple tech support for your parents](https://github.com/cyranohelp/cyrano)** — 18 points, 3 comments on [Show HN](https://news.ycombinator.com/item?id=51015424) (2026-12-22)
 - **[Show HN: Str – fast, Z3-verified x86-64 string library in a custom SIMD DSL](https://github.com/pg83/str)** — 16 points, 5 comments on [Show HN](https://news.ycombinator.com/item?id=51036624) (2026-12-24)
-- **[Show HN: A 1.15 MB prompt injection model in TypeScript that runs in 0.15ms](https://github.com/anthod0/fast-prompt-guard)** — 15 points, 3 comments on [Show HN](https://news.ycombinator.com/item?id=51039292) (2026-12-24)
-- **[Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)](https://github.com/thom-heinrich/piratecontextprotocol)** — 197 points, 7 comments on [Show HN](https://news.ycombinator.com/item?id=51012583) (2026-12-22)
 <!-- AUTO-FEED:END -->
 
 ## CLI & Terminal
