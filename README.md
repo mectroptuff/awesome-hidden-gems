@@ -18,8 +18,11 @@ A bot checks [Hacker News Show HN](https://news.ycombinator.com/show) every day,
 _Refreshed automatically every day by [`scripts/update_feed.py`](scripts/update_feed.py) — see [`.github/workflows/auto-update.yml`](.github/workflows/auto-update.yml). Last run timestamp is inside the block below._
 
 <!-- AUTO-FEED:START -->
-_Last checked: 2027-01-01 15:28 UTC._
+_Last checked: 2027-01-02 14:10 UTC._
 
+- **[Show HN: Yonder – Fast, real-time code sync over SSH for remote dev boxes](https://github.com/calebj0seph/yonder)** — 29 points, 5 comments on [Show HN](https://news.ycombinator.com/item?id=51148930) (2027-01-01)
+- **[Show HN: mi1gba – Run Monkey Island 1 on a GBA](https://github.com/iamjackg/mi1gba)** — 27 points, 2 comments on [Show HN](https://news.ycombinator.com/item?id=51148773) (2027-01-01)
+- **[Show HN: Creating lean proofs for more minor theories with public agents](https://github.com/rubberduckmaths/octonary-cubic)** — 18 points, 1 comments on [Show HN](https://news.ycombinator.com/item?id=51141439) (2027-01-01)
 - **[Show HN: Raxis – I rebuilt PyTorch's core to understand how it works](https://github.com/pgmesa/raxis)** — 52 points, 2 comments on [Show HN](https://news.ycombinator.com/item?id=51119028) (2026-12-30)
 - **[Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling](https://github.com/ianchitdas/Cadence)** — 48 points, 15 comments on [Show HN](https://news.ycombinator.com/item?id=51145206) (2027-01-01)
 - **[Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP](https://github.com/sunmodza/picgrep)** — 114 points, 24 comments on [Show HN](https://news.ycombinator.com/item?id=51129845) (2026-12-31)
@@ -42,9 +45,6 @@ _Last checked: 2027-01-01 15:28 UTC._
 - **[Show HN: Zr – Ruby compiler written in Ruby](https://github.com/ryanseys/zr)** — 20 points, 3 comments on [Show HN](https://news.ycombinator.com/item?id=51054032) (2026-12-25)
 - **[Show HN: BUSE – Block Devices in Userspace](https://github.com/guilt/buse)** — 82 points, 37 comments on [Show HN](https://news.ycombinator.com/item?id=51037202) (2026-12-24)
 - **[Show HN: CeDesk – MIT-licensed, self-hosted alternative to Zendesk and Intercom](https://github.com/Cevanos/CeDesk)** — 19 points, 24 comments on [Show HN](https://news.ycombinator.com/item?id=51019279) (2026-12-23)
-- **[Show HN: Jade – A local-first Markdown workspace for humans and AI agents](https://github.com/ianchitdas/Jade)** — 18 points, 7 comments on [Show HN](https://news.ycombinator.com/item?id=51022099) (2026-12-23)
-- **[Show HN: Dead-simple tech support for your parents](https://github.com/cyranohelp/cyrano)** — 18 points, 3 comments on [Show HN](https://news.ycombinator.com/item?id=51015424) (2026-12-22)
-- **[Show HN: Str – fast, Z3-verified x86-64 string library in a custom SIMD DSL](https://github.com/pg83/str)** — 16 points, 5 comments on [Show HN](https://news.ycombinator.com/item?id=51036624) (2026-12-24)
 <!-- AUTO-FEED:END -->
 
 ## CLI & Terminal
